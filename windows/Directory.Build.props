@@ -1,0 +1,12 @@
+<Project>
+  <PropertyGroup>
+    <LangVersion>12.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <Version>0.4.0</Version>
+    <!-- Runs on a newer installed runtime when NET 8 is missing -->
+    <RollForward>Major</RollForward>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,12 @@
+# Line endings per file type
+* text=auto
+*.sh      text eol=lf
+gradlew   text eol=lf
+*.bat     text eol=crlf
+*.cmd     text eol=crlf
+*.sln     text eol=crlf
+
+# Binary files
+*.png     binary
+*.ico     binary
+*.jar     binary

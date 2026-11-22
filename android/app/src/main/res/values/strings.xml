@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CursorBridge</string>
+    <string name="tagline">Your PC\'s mouse, keyboard and clipboard, on this phone.</string>
+    <string name="label_status">Status</string>
+    <string name="label_setup">Setup</string>
+    <string name="label_connect">Connect</string>
+
+    <!-- Status -->
+    <string name="status_idle">Not connected</string>
+    <string name="status_connecting">Connecting to %1$s…</string>
+    <string name="status_handshaking">Checking with the PC…</string>
+    <string name="status_connected">Connected to %1$s</string>
+    <string name="status_connected_via">Connected to %1$s via %2$s</string>
+    <string name="status_disconnected">Not connected</string>
+    <string name="detail_idle">Find your PC below to get started.</string>
+    <string name="detail_connected_ready">Move your PC\'s mouse off the edge of its screen to use this phone. Press Scroll Lock on the PC to bring it back. Tip: with USB debugging on, the PC uses Direct mode for a real mouse and keyboard.</string>
+    <string name="detail_connected_setup">Connected. Finish the setup step below so the mouse can tap and type here.</string>
+    <string name="detail_retrying">Trying again automatically…</string>
+    <string name="stats_format">Latency %1$s · %2$s</string>
+    <string name="link_fast">fast link</string>
+    <string name="link_reliable">reliable link (USB or TCP)</string>
+    <string name="send_clipboard">Send clipboard</string>
+    <string name="disconnect">Disconnect</string>
+
+    <!-- Setup -->
+    <string name="setup_title">One more step: allow control</string>
+    <string name="setup_body">Turn on CursorBridge under Accessibility so the PC\'s mouse can show a cursor, tap, scroll and type on this phone. CursorBridge only acts on input from your paired PC.</string>
+    <string name="setup_button">Open Accessibility settings</string>
+    <string name="setup_restricted_hint">If Android says the setting is restricted: open App info for CursorBridge, tap ⋮, then Allow restricted settings.</string>
+
+    <!-- Connect -->
+    <string name="connect_body">Start CursorBridge on the PC first. Both devices need to be on the same Wi-Fi.</string>
+    <string name="scan">Find my PC</string>
+    <string name="scanning">Looking for PCs…</string>
+    <string name="no_hosts">No PC found. Check that the CursorBridge host is running and allowed through Windows Firewall, or connect by address below.</string>
+    <string name="host_paired">Paired · tap to connect</string>
+    <string name="host_new">New · tap to pair</string>
+    <string name="manual_toggle_closed">Connect by address  ▸</string>
+    <string name="manual_toggle_open">Connect by address  ▾</string>
+    <string name="manual_hint">PC address, e.g. 192.168.1.20</string>
+    <string name="manual_help">The PC\'s address is shown in the host window. Over USB, run  adb reverse tcp:48651 tcp:48651  on the PC, then enter 127.0.0.1.</string>
+    <string name="connect">Connect</string>
+    <string name="connect_usb">Connect over USB</string>
+    <string name="connect_bluetooth">Bluetooth</string>
+    <string name="usb_hint">Connecting over USB. Keep the cable in and USB debugging on; the PC app sets up the cable link automatically.</string>
+    <string name="bt_pick_title">Choose your PC</string>
+    <string name="bt_none_title">No paired PC</string>
+    <string name="bt_none_body">Pair this phone with your PC in Bluetooth settings first, then come back and tap Bluetooth again.</string>
+    <string name="bt_open_settings">Open Bluetooth settings</string>
+    <string name="bt_permission_needed">CursorBridge needs the Nearby devices permission to use Bluetooth.</string>
+    <string name="invalid_address">Enter a valid IP address or host name.</string>
+
+    <!-- Test -->
+    <string name="test_toggle_closed">Diagnostics  ▸</string>
+    <string name="test_toggle_open">Diagnostics  ▾</string>
+    <string name="test_help">Type  t  in the PC window: a dot should circle smoothly here.</string>
+
+    <!-- Forget -->
+    <string name="forget">Forget paired PCs</string>
+    <string name="forget_confirm_title">Forget all paired PCs?</string>
+    <string name="forget_confirm_body">You will need to compare a pairing code again next time you connect.</string>
+    <string name="forget_confirm_yes">Forget</string>
+    <string name="cancel">Cancel</string>
+    <string name="forgot_all">Forgot all paired PCs.</string>
+
+    <!-- Pairing -->
+    <string name="pair_title">Pair with %1$s?</string>
+    <string name="pair_message">Check that the PC shows exactly this code:</string>
+    <string name="pair_footer">Only confirm if both codes are identical.</string>
+    <string name="pair_confirm">Codes match</string>
+    <string name="pair_reject">Don\'t pair</string>
+
+    <!-- Notifications -->
+    <string name="channel_status">Connection status</string>
+    <string name="channel_pairing">Pairing requests</string>
+    <string name="notif_pairing_title">Pairing request from %1$s</string>
+    <string name="notif_pairing_text">Open CursorBridge to compare the code.</string>
+    <string name="notif_stop">Disconnect</string>
+    <string name="notif_send_clipboard">Send clipboard to PC</string>
+
+    <!-- Accessibility service -->
+    <string name="a11y_label">CursorBridge mouse &amp; keyboard</string>
+    <string name="a11y_description">Lets your paired Windows PC control this phone: shows the PC\'s mouse cursor, turns clicks and scrolling into taps and swipes, and types what you enter on the PC keyboard. It only reads the text field you are typing into, never collects screen content, and only acts on input from the PC you paired with a code.</string>
+</resources>

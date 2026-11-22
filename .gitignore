@@ -1,0 +1,62 @@
+# Android and Gradle
+.gradle/
+.kotlin/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+*.apk
+*.aab
+*.ap_
+*.dex
+output-metadata.json
+*.hprof
+
+# Signing keys and secrets
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+*.pfx
+*.p12
+*.snk
+.env
+.env.*
+
+# NET and Visual Studio
+[Bb]in/
+[Oo]bj/
+windows/dist/
+publish/
+artifacts/
+TestResults/
+*.trx
+*.coverage
+coverage*.xml
+.vs/
+*.user
+*.suo
+*.userprefs
+*.rsuser
+*.ncrunch*
+_ReSharper*/
+
+# IDEs and editors
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+
+# Operating systems
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# Logs and local backups
+*.log
+_backup*/

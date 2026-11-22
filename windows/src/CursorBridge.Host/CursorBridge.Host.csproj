@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <!-- Desktop window and tray by default with a console switch -->
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <!-- Explicit usings avoid WinForms type name clashes -->
+    <ImplicitUsings>disable</ImplicitUsings>
+    <RootNamespace>CursorBridge.Host</RootNamespace>
+    <AssemblyName>CursorBridgeHost</AssemblyName>
+    <Product>CursorBridge</Product>
+    <ApplicationIcon>cursorbridge.ico</ApplicationIcon>
+    <ServerGarbageCollection>false</ServerGarbageCollection>
+    <ConcurrentGarbageCollection>true</ConcurrentGarbageCollection>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="cursorbridge.ico" LogicalName="cursorbridge.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CursorBridge.Core\CursorBridge.Core.csproj" />
+  </ItemGroup>
+</Project>

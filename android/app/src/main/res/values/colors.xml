@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Monochrome palette -->
+    <color name="cb_black">#FF000000</color>
+    <color name="cb_surface">#FF0B0B0B</color>
+    <color name="cb_surface_raised">#FF141414</color>
+    <color name="cb_line">#FF262626</color>
+    <color name="cb_muted">#FF8A8A8A</color>
+    <color name="cb_soft">#FFC8C8C8</color>
+    <color name="cb_white">#FFFFFFFF</color>
+</resources>

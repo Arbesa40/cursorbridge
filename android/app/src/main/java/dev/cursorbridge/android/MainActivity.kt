@@ -24,6 +24,7 @@ import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.repeatOnLifecycle
 import com.google.android.material.button.MaterialButton
 import com.google.android.material.card.MaterialCardView
+import com.google.android.material.materialswitch.MaterialSwitch
 import dev.cursorbridge.protocol.ConnectionState
 import dev.cursorbridge.protocol.DiscoveredHost
 import dev.cursorbridge.protocol.DiscoveryClient
@@ -101,6 +102,7 @@ class MainActivity : AppCompatActivity() {
             BridgeService.connect(this, "127.0.0.1", Protocol.CONTROL_PORT, Protocol.REALTIME_PORT, null)
         }
         findViewById<Button>(R.id.bluetoothButton).setOnClickListener { connectBluetooth() }
+        bindMouseSettings()
 
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU &&
             ContextCompat.checkSelfPermission(this, Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED
@@ -293,6 +295,18 @@ class MainActivity : AppCompatActivity() {
 
     private fun openAccessibilitySettings() {
         runCatching { startActivity(Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS)) }
+    }
+
+    // The accessibility service reads these each time, so changes apply at once
+    private fun bindMouseSettings() {
+        val mouse = MouseSettings(this)
+        fun bind(id: Int, get: () -> Boolean, set: (Boolean) -> Unit) {
+            findViewById<MaterialSwitch>(id).apply {
+                isChecked = get()
+                setOnCheckedChangeListener { _, on -> set(on) }
+            }
+        }
+        bind(R.id.wheelPagesSwitch, { mouse.wheelTurnsPages }) { mouse.wheelTurnsPages = it }
     }
 
     private fun confirmForget() {

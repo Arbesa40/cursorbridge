@@ -58,6 +58,9 @@
 
     <!-- Forget -->
     <string name="forget">Forget paired PCs</string>
+    <string name="mouse_settings">Mouse</string>
+    <string name="mouse_settings_help">How the PC\'s mouse behaves on the phone in Basic mode.</string>
+    <string name="wheel_pages">Scrolling turns home screen pages</string>
     <string name="forget_confirm_title">Forget all paired PCs?</string>
     <string name="forget_confirm_body">You will need to compare a pairing code again next time you connect.</string>
     <string name="forget_confirm_yes">Forget</string>

@@ -367,6 +367,12 @@
                     android:layout_marginTop="8dp"
                     android:text="@string/wheel_pages"
                     android:textColor="@color/cb_white" />
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/dragSelectSwitch"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/drag_selects"
+                    android:textColor="@color/cb_white" />
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
 

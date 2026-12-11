@@ -85,4 +85,5 @@
     <!-- Accessibility service -->
     <string name="a11y_label">CursorBridge mouse &amp; keyboard</string>
     <string name="a11y_description">Lets your paired Windows PC control this phone: shows the PC\'s mouse cursor, turns clicks and scrolling into taps and swipes, and types what you enter on the PC keyboard. It only reads the text field you are typing into, never collects screen content, and only acts on input from the PC you paired with a code.</string>
+    <string name="drag_selects">Dragging in a text field selects text</string>
 </resources>

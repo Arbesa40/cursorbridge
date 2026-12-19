@@ -308,6 +308,7 @@ class MainActivity : AppCompatActivity() {
         }
         bind(R.id.wheelPagesSwitch, { mouse.wheelTurnsPages }) { mouse.wheelTurnsPages = it }
         bind(R.id.dragSelectSwitch, { mouse.dragSelectsText }) { mouse.dragSelectsText = it }
+        bind(R.id.flingSwitch, { mouse.touchpadFling }) { mouse.touchpadFling = it }
     }
 
     private fun confirmForget() {
